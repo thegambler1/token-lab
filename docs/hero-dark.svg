@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" width="100%" height="100%" fill="none">
+  <defs>
+    <linearGradient id="bgGradD" x1="0" y1="0" x2="900" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#09090b"/>
+      <stop offset="100%" stop-color="#121216"/>
+    </linearGradient>
+    <linearGradient id="accentGradD" x1="0" y1="0" x2="240" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <style>
+      @keyframes pulseDot {
+        0%, 100% { opacity: 1; transform: scale(1); }
+        50% { opacity: 0.45; transform: scale(0.85); }
+      }
+      @keyframes floatCard {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-4px); }
+      }
+      .pulse { animation: pulseDot 2.4s ease-in-out infinite; transform-origin: 486px 76px; }
+      .float-ui { animation: floatCard 4.5s ease-in-out infinite; }
+      .font-sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .font-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <!-- Outer Frame -->
+  <rect x="1" y="1" width="898" height="318" rx="16" fill="url(#bgGradD)" stroke="#27272a" stroke-width="1.5"/>
+
+  <!-- Subtle Grid Dots -->
+  <g fill="#27272a">
+    <circle cx="40" cy="40" r="1.5"/><circle cx="80" cy="40" r="1.5"/><circle cx="120" cy="40" r="1.5"/>
+    <circle cx="40" cy="80" r="1.5"/><circle cx="80" cy="80" r="1.5"/><circle cx="120" cy="80" r="1.5"/>
+    <circle cx="40" cy="240" r="1.5"/><circle cx="80" cy="240" r="1.5"/><circle cx="120" cy="240" r="1.5"/>
+    <circle cx="40" cy="280" r="1.5"/><circle cx="80" cy="280" r="1.5"/><circle cx="120" cy="280" r="1.5"/>
+  </g>
+
+  <!-- Left Brand Column -->
+  <g transform="translate(48, 56)">
+    <!-- App Icon -->
+    <rect width="44" height="44" rx="11" fill="#10b981" fill-opacity="0.15" stroke="#10b981" stroke-opacity="0.4"/>
+    <circle cx="17" cy="22" r="6" fill="#10b981"/>
+    <circle cx="27" cy="22" r="6" fill="#fafafa" fill-opacity="0.9"/>
+
+    <text x="60" y="21" class="font-sans" font-size="24" font-weight="700" fill="#fafafa" letter-spacing="-0.5">TokenLab</text>
+    <text x="60" y="40" class="font-mono" font-size="11" fill="#10b981">v1.0 · DESIGN TOKEN &amp; WCAG PLAYGROUND</text>
+
+    <text x="0" y="88" class="font-sans" font-size="15" fill="#a1a1aa">Test color tokens, modular type scales, and border radii</text>
+    <text x="0" y="110" class="font-sans" font-size="15" fill="#a1a1aa">against live UI components with real-time WCAG 2.1</text>
+    <text x="0" y="132" class="font-sans" font-size="15" fill="#a1a1aa">contrast auditing and instant code export.</text>
+
+    <!-- Stack Pills -->
+    <g transform="translate(0, 162)">
+      <rect x="0" y="0" width="76" height="26" rx="6" fill="#18181b" stroke="#27272a"/>
+      <text x="38" y="17" text-anchor="middle" class="font-mono" font-size="11" fill="#e4e4e7">React 18</text>
+
+      <rect x="84" y="0" width="96" height="26" rx="6" fill="#18181b" stroke="#27272a"/>
+      <text x="132" y="17" text-anchor="middle" class="font-mono" font-size="11" fill="#e4e4e7">Tailwind CSS</text>
+
+      <rect x="188" y="0" width="68" height="26" rx="6" fill="#18181b" stroke="#27272a"/>
+      <text x="222" y="17" text-anchor="middle" class="font-mono" font-size="11" fill="#e4e4e7">Vite 5</text>
+
+      <rect x="264" y="0" width="92" height="26" rx="6" fill="#10b981" fill-opacity="0.14" stroke="#10b981" stroke-opacity="0.35"/>
+      <text x="310" y="17" text-anchor="middle" class="font-mono" font-size="11" font-weight="600" fill="#34d399">Zero-Bloat</text>
+    </g>
+  </g>
+
+  <!-- Right Floating UI Preview Widget -->
+  <g class="float-ui" transform="translate(460, 44)">
+    <rect x="0" y="0" width="392" height="232" rx="14" fill="#18181b" stroke="#27272a" stroke-width="1.5"/>
+
+    <!-- Top Status Row -->
+    <rect x="18" y="18" width="142" height="26" rx="6" fill="#10b981" fill-opacity="0.15"/>
+    <circle cx="30" cy="31" r="4" fill="#10b981" class="pulse"/>
+    <text x="42" y="35" class="font-mono" font-size="11" font-weight="600" fill="#34d399">WCAG AAA · 18.4:1</text>
+
+    <text x="372" y="35" text-anchor="end" class="font-mono" font-size="11" fill="#71717a">1.25x · 12px</text>
+
+    <!-- Preview Card Content -->
+    <text x="18" y="76" class="font-sans" font-size="17" font-weight="700" fill="#fafafa">Measurable UI Contrast</text>
+    <text x="18" y="98" class="font-sans" font-size="12" fill="#a1a1aa">Live token preview synced directly to CSS &amp; Tailwind.</text>
+
+    <!-- Swatch Strip -->
+    <g transform="translate(18, 118)">
+      <rect x="0" y="0" width="84" height="44" rx="8" fill="#09090b" stroke="#27272a"/>
+      <text x="10" y="18" class="font-mono" font-size="9" fill="#71717a">BG</text>
+      <text x="10" y="33" class="font-mono" font-size="10" fill="#e4e4e7">#09090B</text>
+
+      <rect x="92" y="0" width="84" height="44" rx="8" fill="#18181b" stroke="#3f3f46"/>
+      <text x="102" y="18" class="font-mono" font-size="9" fill="#71717a">SURFACE</text>
+      <text x="102" y="33" class="font-mono" font-size="10" fill="#e4e4e7">#18181B</text>
+
+      <rect x="184" y="0" width="84" height="44" rx="8" fill="#10b981"/>
+      <text x="194" y="18" class="font-mono" font-size="9" fill="#064e3b">PRIMARY</text>
+      <text x="194" y="33" class="font-mono" font-size="10" font-weight="700" fill="#09090b">#10B981</text>
+
+      <rect x="276" y="0" width="80" height="44" rx="8" fill="#fafafa"/>
+      <text x="286" y="18" class="font-mono" font-size="9" fill="#52525b">TEXT</text>
+      <text x="286" y="33" class="font-mono" font-size="10" font-weight="700" fill="#09090b">#FAFAFA</text>
+    </g>
+
+    <!-- Bottom Code Bar -->
+    <rect x="18" y="176" width="356" height="36" rx="8" fill="#09090b" stroke="#27272a"/>
+    <text x="30" y="198" class="font-mono" font-size="11" fill="#34d399">--color-primary: #10b981; --radius-base: 12px;</text>
+  </g>
+</svg>

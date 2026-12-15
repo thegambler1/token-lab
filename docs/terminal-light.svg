@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 148" width="100%" height="100%" fill="none">
+  <style>
+    @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    .cursor { animation: blink 1.1s infinite; }
+    .font-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+  </style>
+  <rect x="1" y="1" width="898" height="146" rx="14" fill="#ffffff" stroke="#e4e4e7" stroke-width="1.5"/>
+  <path d="M1 15C1 7.26801 7.26801 1 15 1H885C892.732 1 899 7.26801 899 15V36H1V15Z" fill="#f4f4f5"/>
+  <circle cx="22" cy="18" r="5" fill="#ef4444"/>
+  <circle cx="38" cy="18" r="5" fill="#f59e0b"/>
+  <circle cx="54" cy="18" r="5" fill="#10b981"/>
+  <text x="450" y="22" text-anchor="middle" class="font-mono" font-size="11" fill="#71717a">quickstart — bash</text>
+
+  <text x="24" y="64" class="font-mono" font-size="13" fill="#059669">$</text>
+  <text x="42" y="64" class="font-mono" font-size="13" fill="#18181b">git clone https://github.com/thegambler1/token-lab.git &amp;&amp; cd token-lab</text>
+
+  <text x="24" y="92" class="font-mono" font-size="13" fill="#059669">$</text>
+  <text x="42" y="92" class="font-mono" font-size="13" fill="#18181b">npm install &amp;&amp; npm run dev</text>
+
+  <text x="24" y="120" class="font-mono" font-size="13" fill="#71717a">➜  Local:   http://localhost:5173/</text>
+  <rect x="308" y="108" width="8" height="15" fill="#059669" class="cursor"/>
+</svg>
